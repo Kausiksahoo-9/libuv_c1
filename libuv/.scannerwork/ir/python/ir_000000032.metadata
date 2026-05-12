@@ -1,0 +1,8 @@
+manpage.man_role
+false
+ac189b56f2f37d3fdb8a214b56434aa5
+manpage.make_link_node
+re.compile
+==
+group
+match
